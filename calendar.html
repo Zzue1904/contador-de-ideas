@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Calendario</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Calendario de Publicaciones 📅</h1>
+
+<div class="menu">
+
+<a href="index.html">
+🏠 Dashboard
+</a>
+
+<a href="ideas.html">
+💡 Ideas
+</a>
+
+<a href="stats.html">
+📊 Stats
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>➕ Nueva Publicación</h2>
+
+<input
+type="date"
+id="fechaPost">
+
+<input
+type="time"
+id="horaPost">
+
+<select id="cuentaPost">
+
+<option>Personal</option>
+<option>Blogs</option>
+<option>Escritos</option>
+<option>YouTube</option>
+
+</select>
+
+<select id="redPost">
+
+<option>TikTok</option>
+<option>Instagram</option>
+<option>YouTube</option>
+
+</select>
+
+<input
+id="descripcionPost"
+placeholder="Descripción">
+
+<button onclick="agregarPost()">
+Guardar
+</button>
+
+</div>
+
+<div id="calendarContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

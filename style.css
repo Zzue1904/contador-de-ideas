@@ -1,0 +1,125 @@
+body{
+    margin:0;
+    padding:20px;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(
+    180deg,
+    #ffdff0,
+    #e7dcff,
+    #dff0ff
+    );
+    min-height:100vh;
+    text-align:center;
+    color:#444;
+}
+
+h1{
+    color:#8b6dd8;
+    margin-bottom:20px;
+}
+
+.menu{
+    margin-bottom:25px;
+}
+
+.menu a{
+    text-decoration:none;
+    background:white;
+    padding:10px 16px;
+    margin:5px;
+    border-radius:14px;
+    display:inline-block;
+    color:#7a67d8;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card{
+    background:white;
+    max-width:700px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:24px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.dashboard{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.dashboard .card{
+    width:220px;
+}
+
+input,
+select,
+textarea{
+    width:90%;
+    padding:12px;
+    margin:8px 0;
+    border-radius:14px;
+    border:1px solid #ddd;
+    font-size:15px;
+}
+
+textarea{
+    height:100px;
+    resize:none;
+}
+
+button{
+    border:none;
+    background:#cfd8ff;
+    padding:12px 18px;
+    border-radius:14px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+.idea-card{
+    background:white;
+    max-width:700px;
+    margin:15px auto;
+    padding:18px;
+    border-radius:20px;
+    text-align:left;
+    border-left:10px solid #ffb7dc;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.idea-title{
+    color:#8b6dd8;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.idea-status{
+    color:#ff7db7;
+    font-weight:bold;
+}
+
+.idea-priority{
+    color:#6f8dff;
+    font-weight:bold;
+}
+
+.delete-btn{
+    background:#ffb7b7;
+    margin-top:10px;
+}
+
+.success{
+    color:#6fbe7a;
+    font-weight:bold;
+}
+
+.warning{
+    color:#ff8c8c;
+    font-weight:bold;
+}

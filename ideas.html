@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ideas</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Banco de Ideas 💡</h1>
+
+<div class="menu">
+
+<a href="index.html">
+🏠 Dashboard
+</a>
+
+<a href="calendar.html">
+📅 Calendario
+</a>
+
+<a href="stats.html">
+📊 Stats
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>➕ Nueva Idea</h2>
+
+<select id="redSocial">
+
+<option>TikTok</option>
+<option>Instagram</option>
+<option>YouTube</option>
+
+</select>
+
+<select id="cuenta">
+
+<option>Personal</option>
+<option>Blogs</option>
+<option>Escritos</option>
+<option>YouTube</option>
+
+</select>
+
+<input
+id="tituloIdea"
+placeholder="Título">
+
+<textarea
+id="descripcionIdea"
+placeholder="Descripción">
+</textarea>
+
+<select id="prioridad">
+
+<option>Alta</option>
+<option>Media</option>
+<option>Baja</option>
+
+</select>
+
+<select id="estadoIdea">
+
+    <option>Idea</option>
+    
+    <option>Investigando</option>
+    
+    <option>Guion</option>
+    
+    <option>Grabando</option>
+    
+    <option>Editando</option>
+    
+    <option>Programado</option>
+    
+    <option>Publicado</option>
+    
+    </select>
+
+<button onclick="agregarIdea()">
+Guardar Idea
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>🎲 Generador de Ideas</h2>
+
+<button onclick="ideaAleatoria()">
+Generar Idea
+</button>
+
+<p id="ideaRandom"></p>
+
+</div>
+
+<div id="ideasContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
